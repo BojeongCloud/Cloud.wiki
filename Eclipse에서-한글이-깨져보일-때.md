@@ -4,9 +4,9 @@
 
 ## .c 파일의 한글 깨짐현상 해결
 Edit > Set Encoding > Other: UTF-8  
-![Text Encoding Open Setting](Images/Wiki/Encoding/Text_Encoding_Edit)  
-![Text Encoding Set UTF-8](Images/Wiki/Encoding/Text_Encoding_Set)
+![Text Encoding Open Setting](https://github.com/Manicarus/BJCloud/blob/master/Images/Wiki/Encoding/Text_Encoding_Edit.png)  
+![Text Encoding Set UTF-8](https://github.com/Manicarus/BJCloud/blob/master/Images/Wiki/Encoding/Text_Encoding_Setting.png)
 
 ## 콘솔의 한글 깨짐현상 해결
 Run > Run Configuration > 프로젝트 이름의 실행파일 선택 > Common 탭 선택 > Encoding > Other: UTF-8  
-![Console Encoding](Images/Wiki/Encoding/Console_Encoding)
+![Console Encoding](https://github.com/Manicarus/BJCloud/blob/master/Images/Wiki/Encoding/Console_Encoding.jpg)
