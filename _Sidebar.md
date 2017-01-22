@@ -7,4 +7,4 @@
 
 ## 원로원
 - [원로원의 권고문 및 철학](https://github.com/Manicarus/BJCloud/wiki/%EC%9B%90%EB%A1%9C%EC%9B%90%EC%9D%98-%EA%B6%8C%EA%B3%A0%EB%AC%B8-%EB%B0%8F-%EC%B2%A0%ED%95%99)
-= [프로그래밍은 어떻게 공부하면 효율적일까?]()
+- [프로그래밍은 어떻게 공부하면 효율적일까?]()
