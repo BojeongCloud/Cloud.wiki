@@ -6,7 +6,7 @@
 
 보정 구름은 2013년부터 활동을 시작한 이후, 꾸준히 졸업생을 배출하면서 졸업생들의 지원 아래 재학생들이 소프트웨어 교육 및 개발에 참여할 수 있는 기회를 제공하고 있습니다.
 
-![아두이노](http://www.arduino.org/images/arduino_official_Logo__.png) ![오픈소스 하드웨어](https://www.tablix.org/~avian/blog/images2/2011/12/open_source_hardware_logo-t.png)
+![오픈소스 하드웨어](https://www.tablix.org/~avian/blog/images2/2011/12/open_source_hardware_logo-t.png)
 
 C언어 교육으로 동아리 활동을 시작하였고 학생들이 하드웨어를 다루는 경험을 느낄 수 있도록 [아두이노](https://namu.wiki/w/Arduino)와 3D 프린터를 접할 수 있는 기회를 제공하고 있습니다.
 
